@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Use the SVG logo as the primary favicon; keep the ICO as a fallback for older browsers -->
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <title>Soil Farming Agent</title>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="module">
+      import("/client/App.tsx").then((m) => {
+        if (m && typeof m.mountApp === "function") m.mountApp();
+      }).catch((e) => console.error('Failed to mount app', e));
+    </script>
+  </body>
+</html>

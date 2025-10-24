@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#27ae60" />
+  
+  <!-- Soil layers -->
+  <path d="M10,70 Q50,60 90,70 L90,90 Q50,80 10,90 Z" fill="#8B4513" />
+  <path d="M10,75 Q50,65 90,75 L90,95 Q50,85 10,95 Z" fill="#6B3E26" />
+  
+  <!-- Plant stem -->
+  <path d="M50,10 Q48,40 50,70" stroke="#2ecc71" stroke-width="3" fill="none" />
+  
+  <!-- Leaves -->
+  <path d="M50,30 Q60,25 65,30" stroke="#2ecc71" stroke-width="2" fill="#2ecc71" />
+  <path d="M50,40 Q40,35 35,40" stroke="#2ecc71" stroke-width="2" fill="#2ecc71" />
+  <path d="M50,50 Q60,45 70,50" stroke="#2ecc71" stroke-width="2" fill="#2ecc71" />
+  <path d="M50,60 Q40,55 30,60" stroke="#2ecc71" stroke-width="2" fill="#2ecc71" />
+  
+  <!-- Seedling top -->
+  <circle cx="50" cy="10" r="5" fill="#2ecc71" />
+</svg>
